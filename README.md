@@ -10,6 +10,7 @@ What we learned from building Roblox game prototypes with Claude, and how to tea
 | [checklists](checklists/README.md) | Lists to use before each step |
 | [templates](templates) | Files to copy into your own project |
 | [scripts](scripts/README.md) | Small, general-purpose scripts |
+| [skills](skills/README.md) | Our own skill for Claude Code: `roblox-lessons` (draft) |
 | [MISTAKES.md](MISTAKES.md) | The ten mistakes we repeat most |
 
 **Start here:** [How Claude learns your way of working](training/01-how-claude-learns.md).
