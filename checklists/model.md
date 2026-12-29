@@ -1,0 +1,12 @@
+# 3D model
+- [ ] Renders approved: front, side, back, player's view
+- [ ] Scale compared with a character
+- [ ] Normals face outwards, no open edges by accident
+- [ ] No part is floating
+- [ ] No piece is too thin to upload
+- [ ] Moving parts are separate, with the origin on the joint
+- [ ] Bone names are unique
+- [ ] Export was reimported and compared
+- [ ] Triangle count suits the number of copies on screen
+- [ ] Simple collision
+- [ ] No brand logos; licence known

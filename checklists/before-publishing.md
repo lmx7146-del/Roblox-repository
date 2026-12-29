@@ -1,0 +1,11 @@
+# Before publishing
+- [ ] Two real clients
+- [ ] A real phone: controls, safe areas, frame rate
+- [ ] Gamepad
+- [ ] First minute watched with a new player, without helping
+- [ ] Console clear of errors
+- [ ] Loading screen has a time limit
+- [ ] Content questionnaire matches the game
+- [ ] Every asset has a known licence
+- [ ] Test buttons and free points are off
+- [ ] A person approved publishing
