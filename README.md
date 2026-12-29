@@ -16,6 +16,14 @@ What we learned from building Roblox game prototypes with Claude, and how to tea
 
 The games themselves are not here: no places, models, maps, stories or game code.
 
+## Skills and credits
+
+Claude did not work from its own knowledge alone. Some prototypes also used third-party skills, which are step-by-step instructions that Claude loads for a task:
+
+- **LihFolk** (`lihfolk-stud-voxel`): method for stud and voxel models in Blender. Used in the tree chopping game and set as the modelling method for the fishing game.
+
+These skills belong to their authors. They are not included in this repository, and its MIT licence does not cover them.
+
 ## Licence
 
 [MIT](LICENSE)
